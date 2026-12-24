@@ -1,0 +1,1 @@
+"""VoxStudio AI Worker microservice."""
